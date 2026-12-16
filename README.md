@@ -1,16 +1,22 @@
-## Hi there 👋
+# Oi, eu sou o Higor 👋
 
-<!--
-**HigorDuarte/HigorDuarte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas na Fatec Mococa, com formação técnica em Desenvolvimento de Sistemas (Etec Francisco Garcia) e formação Full Stack pela Rocketseat.
 
-Here are some ideas to get you started:
+Meus projetos até aqui são de estudo: APIs REST simples em Node.js e TypeScript, testadas localmente, e meu primeiro projeto em React.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias que estudo e uso
+
+JavaScript · TypeScript · Node.js · Express · Prisma · PostgreSQL · SQLite · Docker · Jest · Git
+Aprendendo: React
+
+## 🚀 Projetos em destaque
+
+- **[ClueWord](https://github.com/HigorDuarte/ClueWord)** — jogo de adivinhação de palavras, meu primeiro projeto em React + TypeScript (Vite, CSS Modules)
+- **[Apilog](https://github.com/HigorDuarte/Apilog)** — API de entregas em Node.js/TypeScript com Prisma, JWT, Docker e testes com Jest
+- **[Taskify](https://github.com/HigorDuarte/Taskify)** — API de projetos e tarefas com autenticação JWT e autorização por papel
+
+## 🎯 Agora
+
+Buscando uma oportunidade de estágio ou júnior em desenvolvimento de software e estudando React.
+
+📍 Mococa, SP · 💼 [LinkedIn](https://www.linkedin.com/in/higor-duarte-868304345/) · ✉️ duartehigor10@gmail.com
