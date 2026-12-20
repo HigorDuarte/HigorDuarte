@@ -11,7 +11,7 @@ JavaScript · TypeScript · React · React Router · Node.js · Express · Prism
 ## 🚀 Projetos em destaque
 
 - **[ClueWord](https://github.com/HigorDuarte/ClueWord)** — jogo de adivinhação de palavras, meu primeiro projeto em React + TypeScript (Vite, CSS Modules)
-- **[Product-catalog-React]** — catálogo de produtos com rotas, filtro por categoria, busca por nome e favoritos no localStorage (React, TypeScript, React Router, CSS Modules)
+- **[Product-catalog-React](https://github.com/HigorDuarte/Product-catalog-React.git)** — catálogo de produtos com rotas, filtro por categoria, busca por nome e favoritos no localStorage (React, TypeScript, React Router, CSS Modules)
 - **[Apilog](https://github.com/HigorDuarte/Apilog)** — API de entregas em Node.js/TypeScript com Prisma, JWT, Docker e testes com Jest
 - **[Taskify](https://github.com/HigorDuarte/Taskify)** — API de projetos e tarefas com autenticação JWT e autorização por papel
 
